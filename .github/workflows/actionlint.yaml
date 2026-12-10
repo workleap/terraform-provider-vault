@@ -3,6 +3,9 @@ on:
   push:
     paths:
     - '.github/**'
+permissions:
+  # Permission for checking out code
+  contents: read
 jobs:
   actionlint:
     # using `main` as the ref will keep your workflow up-to-date
