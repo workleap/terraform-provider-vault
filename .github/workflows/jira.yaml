@@ -6,6 +6,9 @@ on:
     types: [opened, closed, reopened]
   issue_comment: # Also triggers when commenting on a PR from the conversation view
     types: [created]
+permissions:
+  # The Jira sync does not use the GITHUB_TOKEN; keep it read-only
+  contents: read
 jobs:
   sync:
     uses: hashicorp/vault-workflows-common/.github/workflows/jira.yaml@623b7b83929fa8b7779ffc56e6d2ad40c415f6d1 # main
