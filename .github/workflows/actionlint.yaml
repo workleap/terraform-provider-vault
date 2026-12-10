@@ -3,7 +3,10 @@ on:
   push:
     paths:
     - '.github/**'
+permissions:
+  # Permission for checking out code
+  contents: read
 jobs:
   actionlint:
     # using `main` as the ref will keep your workflow up-to-date
-    uses: hashicorp/vault-workflows-common/.github/workflows/actionlint.yaml@main
+    uses: hashicorp/vault-workflows-common/.github/workflows/actionlint.yaml@623b7b83929fa8b7779ffc56e6d2ad40c415f6d1 # main
