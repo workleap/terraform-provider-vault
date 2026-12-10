@@ -7,4 +7,4 @@ on:
 jobs:
   go-checks:
     # using `main` as the ref will keep your workflow up-to-date
-    uses: hashicorp/vault-workflows-common/.github/workflows/go-checks.yaml@main
+    uses: hashicorp/vault-workflows-common/.github/workflows/go-checks.yaml@623b7b83929fa8b7779ffc56e6d2ad40c415f6d1 # main
